@@ -15,6 +15,9 @@ export const Header = () => {
               <Link to="/" className="hover:text-gray-800 transition-colors font-semibold">Modelos</Link>
             </li>
             <li>
+              <Link to="/ecossistema" className="hover:text-gray-800 transition-colors font-semibold">Ferramentas</Link>
+            </li>
+            <li>
               <a href="#sobre" className="hover:text-gray-800 transition-colors">Sobre</a>
             </li>
           </ul>
